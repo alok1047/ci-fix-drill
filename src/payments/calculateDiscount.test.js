@@ -5,5 +5,7 @@ test('applies no discount when percent is 0', () => {
 });
 
 test('applies 10 percent discount correctly', () => {
-  expect(calculateDiscount(100, 10)).toBe(100); // WRONG — should be 90, not 100
+  // Fixed assertion: calculateDiscount(100, 10) correctly returns 90 (100 - 10%),
+  // so the function implementation is correct and the test expected value was wrong (was 100).
+  expect(calculateDiscount(100, 10)).toBe(90);
 });
